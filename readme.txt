@@ -1,8 +1,12 @@
 Kansi - draws on the Nokia 9500's cover display (Series 80 v2.0)
 UID3 0x01000A27, app name "Kansi".
 
-WARNING: AS IT IS, KANSI REBOOTS THE 9500 THE MOMENT IT STARTS. See FIRST RUN
-below. It is published as a starting point, not as an app to install.
+*** WARNING ***
+KANSI REBOOTS THE NOKIA 9500 THE MOMENT IT STARTS. Don't install it on a phone
+you need, and save anything open before you try it. The reboot comes from
+OpenChannel() at the end of CKansiAppUi::ConstructL() in Kansi.cpp: take that
+call out before you build on this code. See FIRST RUN below. It is published
+as a starting point, not as an app to install.
 
 THE API
 The cover display has no public API. The cover UI is a separate system ("CUI")

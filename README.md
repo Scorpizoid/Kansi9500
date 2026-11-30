@@ -2,7 +2,10 @@
 
 An experiment in drawing on the **Nokia 9500 Communicator's cover display** (the small outer screen) from a native Series 80 v2.0 app. "Kansi" is Finnish for "cover".
 
-> **Warning: as it is, Kansi reboots the 9500 as soon as it starts.** It is published as a starting point for your own work, not as an app to install. The reason is under [What happened on the phone](#what-happened-on-the-phone).
+> [!WARNING]
+> **Kansi reboots the Nokia 9500 as soon as you start it.** That's how the code is now, and it's kept that way on purpose, as a record of what happened. Don't install it on a phone you need, and save anything open before you try it.
+>
+> The reboot comes from the one call that opens the cover driver, `OpenChannel()` at the end of `CKansiAppUi::ConstructL()` in `Kansi.cpp`. Take that call out before you build on this code. The reason is under [What happened on the phone](#what-happened-on-the-phone).
 
 ![Kansi's cube and test cards, rendered on a PC by tools/cubetest.sh](tools/out/sheet.png)
 
