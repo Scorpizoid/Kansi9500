@@ -1,0 +1,29 @@
+// Kansi.rss
+// Resource file for Kansi - Series 80 v2.0 (Nokia 9500)
+
+NAME KANS
+
+#include <eikon.rh>
+#include <eikcore.rsg>
+#include "Kansi.hrh"
+
+RESOURCE RSS_SIGNATURE { }
+
+RESOURCE TBUF { buf = "Kansi"; }
+
+RESOURCE EIK_APP_INFO
+    {
+    cba = r_kansi_cba;
+    }
+
+RESOURCE CBA r_kansi_cba
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { id = EKansiCmdCube; txt = "Kuutio"; },
+        CBA_BUTTON { id = EKansiCmdCard; txt = "Testikuva"; },
+        CBA_BUTTON { id = EKansiCmdChannel; txt = "Irrota"; },
+        CBA_BUTTON { id = EEikCmdExit; txt = "Sulje"; }
+        };
+    }

@@ -1,0 +1,14 @@
+; Kansi.pkg - SIS package for the Nokia 9500 / 9300 (Series 80 v2.0)
+;
+; Build first (on the VM, in \Kansi):  bldmake bldfiles, abld build armi urel
+; then, from this folder:  makesis Kansi.pkg
+;
+; This .txt is the editable master. The real Kansi.pkg is UTF-16LE + BOM + CRLF,
+; like the other projects. Regenerate after editing:
+;
+;     powershell -Command "[IO.File]::WriteAllText('Kansi.pkg', ((Get-Content -Raw 'Kansi.pkg.txt') -replace \"`r?`n\", \"`r`n\"), [Text.Encoding]::Unicode)"
+;
+#{"Kansi"},(0x01000A27),0,1,0
+;
+"\Symbian\7.0s\S80_DP2_0_SDK\epoc32\release\armi\urel\Kansi.app" - "!:\System\Apps\Kansi\Kansi.app"
+"\Symbian\7.0s\S80_DP2_0_SDK\epoc32\data\z\system\apps\Kansi\Kansi.rsc" - "!:\System\Apps\Kansi\Kansi.rsc"

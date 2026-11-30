@@ -1,0 +1,16 @@
+# Built or rendered: not source. The contact sheet stays for the README.
+tools/out/*
+!tools/out/sheet.png
+*.o
+*.exe
+*.app
+*.rsc
+*.sis
+*.pyc
+__pycache__/
+
+# Copied back from the phone
+kansi.txt
+
+# The blog post draft lives here but isn't part of the project
+blog/

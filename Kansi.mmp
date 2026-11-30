@@ -1,0 +1,25 @@
+// Kansi.mmp
+// Series 80 v2.0 (Nokia 9500) - draws on the cover display through CUILCD.LDD
+
+TARGET        Kansi.app
+TARGETTYPE    app
+UID           0x100039CE 0x01000A27
+TARGETPATH    \system\apps\Kansi
+
+SOURCEPATH    .
+SOURCE        Kansi.cpp
+SOURCE        Cube.cpp
+
+USERINCLUDE   .
+SYSTEMINCLUDE \epoc32\include
+
+RESOURCE      Kansi.rss
+
+LIBRARY       euser.lib
+LIBRARY       apparc.lib
+LIBRARY       cone.lib
+LIBRARY       eikcore.lib
+LIBRARY       gdi.lib
+LIBRARY       ws32.lib
+LIBRARY       fbscli.lib
+LIBRARY       efsrv.lib

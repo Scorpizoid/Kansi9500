@@ -1,0 +1,6 @@
+// Bld.inf
+// Component description file for Kansi - cover display test for the Nokia 9500
+
+PRJ_MMPFILES
+
+Kansi.mmp

@@ -1,0 +1,3 @@
+# Kansi.pkg is UTF-16LE with a BOM, as makesis wants it: never convert it
+*.pkg binary
+*.png binary

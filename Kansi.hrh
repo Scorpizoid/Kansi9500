@@ -1,0 +1,9 @@
+// Kansi.hrh
+// Command IDs (shared by Kansi.rss and the C++ code)
+
+enum TKansiCommands
+    {
+    EKansiCmdCube = 0x1000,     // spinning cube on/off
+    EKansiCmdCard,              // 4K test card
+    EKansiCmdChannel            // close / reopen the channel
+    };
